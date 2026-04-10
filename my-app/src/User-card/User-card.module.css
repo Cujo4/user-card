@@ -1,0 +1,96 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+.card {
+    background-color: bisque;
+    border: 5px solid red;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+    position: relative;
+    width: 300px;
+    height: 450px;
+
+}
+
+.header {
+    border: 2px solid green;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    align-items: center; 
+    width: 100%;
+    flex: 0 0 70%;
+    background-repeat: no-repeat;
+    height: 70%;
+    padding-bottom: 10%;
+
+    background-image: url(https://i.pinimg.com/736x/9e/18/6b/9e186b8e45b0220e527684d042290f18.jpg);
+    background-size: cover;
+    background-position: 0 -70px;
+    color: white;
+    font-weight: 700;
+}
+
+.btn {
+    font-size: 20px;
+    width: 40px;
+    height: 40px;
+    border: none;
+    border-radius: 50%;
+    padding: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 65%;
+    color: white;
+    background-color: rgb(228, 27, 111);
+    cursor: pointer;
+}
+
+.userName {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+.nick {
+    padding: 5px;
+    
+}
+
+.bottom {
+    color: black;
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding-bottom: 10px;
+    flex: 0 0 30%;
+
+}
+
+.stats {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+
